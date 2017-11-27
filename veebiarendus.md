@@ -33,6 +33,8 @@ Lisasime Google Analytics'i. Selle oma lehega ühendamiseks kasutasime monsterin
 
 **Saidil on töötav RSS viide.**  
 
+RSS feed: [https://janrossliiver.me/feed/](https://janrossliiver.me/feed/)
+
 **Saidil on saidikaart XML kujul (ingl sitemap).**   
 
 ![](https://i.imgur.com/0ZuwfHf.jpg)
