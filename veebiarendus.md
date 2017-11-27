@@ -8,7 +8,13 @@
 
 **Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt eraldi lisatud DISQUS vms, mitte sisseehitatud moodul.**    
 
+Kasutusel on küll sisseehitatud moodul, kuid põhjendame seda sellega, et selle kaudu saab lisada hinnanguid toodetele.   
+
+![](https://i.imgur.com/SCZIOft.jpg)
+
 **Saidil on kontaktivorm, mis kasutab spämmitõrjeks reCAPTCHA‘t või muud alternatiivi.**  
+
+![](https://i.imgur.com/lahP69x.jpg)
 
 **Saidile on lisatud Google Analytics või alternatiiv.**  
 
