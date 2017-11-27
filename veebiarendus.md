@@ -36,7 +36,7 @@ Lisasime Google Analytics'i. Selle oma lehega ühendamiseks kasutasime monsterin
 Kasutasime BackupGuard pluginat.   
 
 
-![](https://imgur.com/a/9pPjs)
+![](https://i.imgur.com/aDNWKYX.jpg)
 
 **Saidil on genereeritud sobivad favicon’id (realfavicongenerator.net).**   
 
