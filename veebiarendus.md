@@ -33,11 +33,23 @@ Lisasime Google Analytics'i. Selle oma lehega ühendamiseks kasutasime monsterin
 
 **Saidil on lahendatud varundamine väljaspool serverit (andmebaas ja failid).**  
 
+Kasutasime BackupGuard pluginat.   
+
+
+![](https://imgur.com/a/9pPjs)
+
 **Saidil on genereeritud sobivad favicon’id (realfavicongenerator.net).**   
 
 **Saidil on üles ühe lehe või selle osa ulatuses A-B testimine (nt Google Analytcs’i kaudu) (näiteks kontaktivorm erinevate väljadega).**  
 
 **Saidil on vähemalt ühe sotsiaalvõrgustiku (Twitter, Instagram, Facebook) postituste voog.**  
+
+Kasutasime instagram feed pluginat. (https://smashballoon.com/instagram-feed/)  
+   
+
+
+
+![](https://imgur.com/a/RcInO)
 
 **On olemas Installeerimise juhis, kuidas sellist lehte üles seada ja eraldi tõendus kogu eelpool loetletud funktsionaalsuste kohta GitHub’i Wiki‘i keskkonnas samas repositooriumis.**  
 
