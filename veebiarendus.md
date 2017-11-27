@@ -49,7 +49,7 @@ Kasutasime instagram feed pluginat. (https://smashballoon.com/instagram-feed/)
 
 
 
-![](https://imgur.com/a/RcInO)
+![](https://imgur.com/bTfSgRO)
 
 **On olemas Installeerimise juhis, kuidas sellist lehte üles seada ja eraldi tõendus kogu eelpool loetletud funktsionaalsuste kohta GitHub’i Wiki‘i keskkonnas samas repositooriumis.**  
 
