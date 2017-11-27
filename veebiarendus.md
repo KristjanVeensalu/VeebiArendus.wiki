@@ -1,5 +1,5 @@
 ****Saidil on HTTPS ja kasutakse muid turvalisuse norme (nt admin kataloogile on ligipääs keelatud).****  
-
+![](https://i.imgur.com/EQvTrM5.jpg)
 
 
 **Saidil on näidissisu piisavas mahus. Lehestik paistab korralik ja ei ole liigseid komponente, mida ei kasutata. Lorem, Hipster, Pirate jm Ipsum ei ole lubatud.**    
