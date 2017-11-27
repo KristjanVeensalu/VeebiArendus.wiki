@@ -29,13 +29,21 @@ Lisasime Google Analytics'i. Selle oma lehega ühendamiseks kasutasime monsterin
 
 **Saidil on töötav otsing.**  
 
-
+![](https://i.imgur.com/NaiL7Bm.jpg)
 
 **Saidil on töötav RSS viide.**  
 
 **Saidil on saidikaart XML kujul (ingl sitemap).**   
 
+![](https://i.imgur.com/0ZuwfHf.jpg)
+
 **Saidi kujundus töötab hästi mobiilsel seadmel.**  
+
+![](https://scontent-arn2-1.xx.fbcdn.net/v/t34.0-12/24133413_1944134242270561_73759066_n.jpg?oh=ecd3f099500021f6a909ee5ad8f46a4e&oe=5A1E97B3)   
+
+![](https://scontent-arn2-1.xx.fbcdn.net/v/t34.0-12/24098877_1944134222270563_638937879_n.jpg?oh=89fc46dbd357864f55c0f805092e06de&oe=5A1E8381)   
+
+![](https://scontent-arn2-1.xx.fbcdn.net/v/t34.0-12/24203746_1944134218937230_1197766075_n.jpg?oh=66411fe702ca4c21e3965a49b3ff5337&oe=5A1E750F)
 
 **Saidil on lahendatud varundamine väljaspool serverit (andmebaas ja failid).**  
 
