@@ -25,7 +25,10 @@ Lisasime Google Analytics'i. Selle oma lehega ühendamiseks kasutasime monsterin
 
 **Saidil on galerii (piltide vahetus töötab ka mobiilsel seadmel näpu pühkimisega), e-poe puhul toote juures tootepiltidele sama nõue.**  
 
-**Saidil on erilahendusena ilus ja huvitav Not Found 404 leht (mõtteid).**  
+**Saidil on erilahendusena ilus ja huvitav Not Found 404 leht.**    
+![](https://i.imgur.com/C8wXbFI.jpg)
+
+ 
 
 **Saidil on töötav otsing.**  
 
