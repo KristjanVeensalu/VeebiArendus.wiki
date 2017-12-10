@@ -59,6 +59,11 @@ Kasutasime BackupGuard pluginat.
 **Saidil on genereeritud sobivad favicon’id (realfavicongenerator.net).**   
 
 **Saidil on üles ühe lehe või selle osa ulatuses A-B testimine (nt Google Analytcs’i kaudu) (näiteks kontaktivorm erinevate väljadega).**  
+AB testimine seadistatud läbi Google Optimize, esilehe kaks varianti ilmuvad 50/50 kõigile külastajatele.
+ORIGINAAL:
+![](https://imgur.com/IXBxhtj.jpg)
+VARIANT B:
+![](https://imgur.com/fddfcye.jpg)
 
 **Saidil on vähemalt ühe sotsiaalvõrgustiku (Twitter, Instagram, Facebook) postituste voog.**  
 
