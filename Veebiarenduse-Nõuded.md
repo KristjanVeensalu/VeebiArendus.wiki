@@ -60,6 +60,7 @@ Kasutasime BackupGuard pluginat.
 
 **Saidil on genereeritud sobivad favicon’id (realfavicongenerator.net).**  
 
+Genereeritud freefavicongeneratoriga ja implementeeritud wordpressi teema süsteemiga.
 ![](https://i.imgur.com/9hcQPSo.jpg)
  
 
