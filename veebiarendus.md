@@ -22,9 +22,11 @@ Lisasime Google Analytics'i. Selle oma lehega ühendamiseks kasutasime monsterin
 ![googleanalytics](https://janrossliiver.files.wordpress.com/2017/10/guugleanalytics.png?w=1100)
 
 **Saidil on üks leht küljemenüüga alamlehtedest ja nendele saab ligi. Näiteks leht Toidumenüü. Lehele navigeerides on seal alamenüü küljel Päevapakkumised, Joogikaart, Desserdid jne). Nendel lehtedel liikudes küljemenüü säilib.**   
-
+![](https://i.imgur.com/0iF7QEa.png)
+![](https://i.imgur.com/NRz5sgU.png)
 **Saidil on galerii (piltide vahetus töötab ka mobiilsel seadmel näpu pühkimisega), e-poe puhul toote juures tootepiltidele sama nõue.**  
-
+![](https://i.imgur.com/fK6Rt3S.png)
+![](https://i.imgur.com/435MLjq.png)
 **Saidil on erilahendusena ilus ja huvitav Not Found 404 leht.**    
 ![](https://i.imgur.com/C8wXbFI.jpg)
 
@@ -60,12 +62,6 @@ Kasutasime BackupGuard pluginat.
 **Saidil on genereeritud sobivad favicon’id (realfavicongenerator.net).**   
 
 **Saidil on üles ühe lehe või selle osa ulatuses A-B testimine (nt Google Analytcs’i kaudu) (näiteks kontaktivorm erinevate väljadega).**  
-A-B testimise sai paigaldatud Google Optimize abil. Esilehest on 2 variant, ning kõik külastajad satuvad 50/50 ühele või teisele. 
-
-ORIGINAAL
-![originaal](https://imgur.com/MB58Vdo.jpg) 
-VARIANT B 
-![b variant](https://imgur.com/AJ7doDM.jpg)
 
 **Saidil on vähemalt ühe sotsiaalvõrgustiku (Twitter, Instagram, Facebook) postituste voog.**  
 
