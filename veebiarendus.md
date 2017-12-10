@@ -61,8 +61,9 @@ Kasutasime BackupGuard pluginat.
 
 **Saidil on üles ühe lehe või selle osa ulatuses A-B testimine (nt Google Analytcs’i kaudu) (näiteks kontaktivorm erinevate väljadega).**  
 A-B testimise sai paigaldatud Google Optimize abil. Esilehest on 2 variant, ning kõik külastajad satuvad 50/50 ühele või teisele. 
+
 ORIGINAAL
-![originaal](https://imgur.com/a/fSWZz.jpg) 
+![originaal](https://imgur.com/MB58Vdo.jpg) 
 VARIANT B 
 ![b variant](https://imgur.com/AJ7doDM.jpg)
 
